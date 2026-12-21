@@ -1,0 +1,17 @@
+
+data/
+*.h5ad
+*.h5
+*.mtx
+*.mtx.gz
+*.tsv
+*.tsv.gz
+*.csv.gz
+*.loom
+*.zarr/
+*.parquet
+*.pkl
+*.pickle
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
